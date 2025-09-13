@@ -1,0 +1,1 @@
+mongodb+srv://prithvi:prithvi@geofencecluster.nfcx94a.mongodb.net/?retryWrites=true&w=majority&appName=GeoFenceCluster
